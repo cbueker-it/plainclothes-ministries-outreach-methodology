@@ -66,7 +66,7 @@ We also provide biblical takeaway literature that communicates the foundational 
 
 Our objective is not exclusively to engage in isolated interactions but to develop meaningful relationships through consistency, compassion, prayer, and genuine concern for the spiritual well-being of others.
 
-Core Outreach Activities
+**Core Outreach Activities**
 
 - Intentionally connect with isolated and vulnerable individuals.
 - Listen compassionately and develop meaningful relationships.
