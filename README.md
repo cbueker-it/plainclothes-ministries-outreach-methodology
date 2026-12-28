@@ -36,7 +36,7 @@ The Great Commission instructs followers of Jesus Christ to spread the Gospel an
 
 We recognize that spiritual gifts are given through the Holy Spirit to benefit others, strengthen the body of Christ, and glorify God. The New Testament teaches that spiritual gifts are distributed for the common good (1 Corinthians 12:7) and that believers should utilize their God-given gifts to serve others as faithful stewards of God's grace (1 Peter 4:10–11). We are led into opportunities to utilize our God-given abilities to serve isolated, vulnerable, and spiritually hungry individuals.
 
-We desire biblical accountability, spiritual guidance, and meaningful partnerships with other followers of Jesus Christ. Scripture encourages believers to motivate one another toward love and good works, maintain fellowship, and encourage one another (Hebrews 10:24–25). Documenting our ministry methodologies and foundational theological understanding is part of our commitment to transparency, accountability, spiritual development, and collaboration.
+We are into biblical accountability, spiritual guidance, and meaningful partnerships with other followers of Jesus Christ. Scripture encourages believers to motivate one another toward love and good works, maintain fellowship, and encourage one another (Hebrews 10:24–25). Documenting our ministry methodologies and foundational theological understanding is part of our commitment to transparency, accountability, spiritual development, and collaboration.
 
 **Biblical References**
 
