@@ -173,7 +173,7 @@ Our objective is to develop mutually supportive relationships that strengthen ou
 
 ---
 
-<a name="6"></a>
+<a name="6-financial-transparency-accountability-and-responsible-stewardship"></a>
 
 **6. Financial Transparency, Accountability and Responsible Stewardship**
 
