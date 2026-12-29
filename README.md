@@ -19,6 +19,7 @@ This repository serves as a living document that will continue to develop as we 
 3. [Digital Infrastructure and Sustainable Ministry Funding](#3-digital-infrastructure-and-sustainable-ministry-funding)
 4. [Sustainable and Scalable Ministry Development](#4-sustainable-and-scalable-ministry-development)
 5. [Church Relationships and Community Collaboration](#5-church-relationships-and-community-collaboration)
+6. [Financial Transparency, Accountability and Responsible Stewardship](#6-financial-transparency-accountability-and-responsible-stewardship)
 
 ---
 
@@ -169,6 +170,49 @@ Our objective is to develop mutually supportive relationships that strengthen ou
 - 1 Corinthians 3:6–9
 - 1 Corinthians 12:12–27
 - Philippians 1:5
+
+## 6. Financial Transparency, Accountability and Responsible Stewardship
+
+Through Plainclothes Ministries, we are explicitly committed to responsible stewardship of both our personal finances and the financial resources entrusted to us through contributions. We value financial accountability, integrity and transparency.
+
+We recognize that financial contributions represent the generosity and trust of others and that we are ultimately accountable to God for how these resources are used. Scripture teaches that God will judge every deed, including those done in secret, and that each of us will personally give an account of our lives to Him.
+
+We maintain organized and accurate records of all contributions, expenditures and how financial resources are used throughout our ministry.
+
+On a quarterly basis, we will publish financial summaries and ministry updates documenting:
+
+- Total financial contributions received.
+- Ministry expenditures and allocation of financial resources.
+- Outreach activities, encouraging testimonies and ministry developments, while respecting individual privacy.
+- Upcoming ministry objectives and anticipated resource needs.
+
+Our reports will be made publicly available through GiveSendGo and other relevant digital platforms.
+
+We are working to establish a consistent and sustainable reporting methodology that honors God, respects our donors and serves those to whom we minister. Through this methodology, we seek to demonstrate integrity, maintain trust and provide meaningful transparency to those supporting our ongoing evangelism and missionary efforts.
+
+Financial accountability is not merely an administrative responsibility. It is an expression of biblical obedience, responsible stewardship and respect for the generosity of others.
+
+**Biblical Foundation**
+
+Ecclesiastes 12:14 — God will judge everything we have done, including deeds performed in secret, whether good or evil.
+
+Romans 14:12 — Each of us will personally give an account of our life to God.
+
+2 Corinthians 8:20–21 — We take precautions when administering financial gifts, seeking to conduct ourselves honorably before both God and people.
+
+1 Corinthians 4:2 — Those entrusted with responsibilities must demonstrate faithfulness in carrying them out.
+
+Luke 16:10 — Those who are faithful with little can also be trusted with much, while those who are dishonest with little will also be dishonest with much.
+
+1 Peter 4:10 — Use the gifts God has entrusted to you to serve others as faithful stewards of His grace.
+
+1 Corinthians 3:6–7 — We plant and water, but God provides the spiritual increase. Ultimately, it is God who causes growth.
+
+Scripture passages are contemporary paraphrases.
+
+**Guiding Principles**
+
+Document consistently. Report transparently. Steward responsibly. Glorify God.
 
 ---
 
