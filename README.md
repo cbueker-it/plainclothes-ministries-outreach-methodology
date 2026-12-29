@@ -171,6 +171,10 @@ Our objective is to develop mutually supportive relationships that strengthen ou
 - 1 Corinthians 12:12–27
 - Philippians 1:5
 
+---
+
+<a name="6"></a>
+
 **6. Financial Transparency, Accountability and Responsible Stewardship**
 
 Through Plainclothes Ministries, we are explicitly committed to responsible stewardship of both our personal finances and the financial resources entrusted to us through contributions. We value financial accountability, integrity and transparency.
