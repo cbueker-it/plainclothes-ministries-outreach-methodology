@@ -71,7 +71,7 @@ Our objective is not exclusively to engage in isolated interactions but to devel
 
 - Intentionally connect with isolated and vulnerable individuals.
 - Listen compassionately and develop meaningful relationships.
-- Provide a beef stick and a bottle of water.
+- When someone is okay with us talking with them, we make mention that we have a beef stick and a bottle of water available for for the person.
 - Pray with and for others.
 - Share the Gospel and communicate the need for repentance.
 - Provide Bibles and biblical takeaway literature.
