@@ -133,7 +133,7 @@ Our Gospel tracts are freely available for fellow believers, churches and minist
 
 - Intentionally connect with isolated and vulnerable individuals.
 - Listen compassionately and develop meaningful relationships.
-- Freely offer quality beef sticks and bottled water.
+- Freely offer a quality beef stick and bottle of water to the individuals we pray for.
 - Pray with and for others.
 - Share the Gospel and communicate the need for repentance.
 - Provide Bibles and biblical takeaway literature.
